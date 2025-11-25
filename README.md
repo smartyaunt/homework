@@ -1,4 +1,4 @@
-# 简易 PHP 登录系统 (Simple Login System)
+# 简易 PHP 登录系统
 
 这是一个基于 PHP、MySQL 和原生 JavaScript/CSS 构建的安全登录系统
 
@@ -30,6 +30,10 @@ homework/
 ├── index.php            # 登录页面
 ├── logout.php           # 退出登录
 ├── setup.php            # 数据库初始化脚本 (安装用)
+├── figma/               # 任务二：Figma 网页还原项目
+│   ├── index.html       # LP 首页
+│   ├── style.css        # LP 样式
+│   └── script.js        # LP 交互逻辑
 └── README.md            # 项目说明
 ```
 
@@ -41,7 +45,7 @@ homework/
 *   Web 服务器 (Apache/Nginx)
 
 ### 2. 配置数据库
-1.  确保你的 MySQL 服务已启动。
+1.  确保MySQL 服务已启动。
 2.  打开 `db.php` 和 `setup.php`，检查以下配置是否符合你的环境（默认配置如下）：
     ```php
     $host = 'localhost';
@@ -68,7 +72,15 @@ http://localhost/homework/index.php
 *   用户名：`admin`
 *   密码：`123456`
 
-## 🎨 自定义背景
-你可以替换 `assets/images/` 目录下的图片来自定义背景
-*   `login.jpg`：登录页面的背景。
-*   `bg.jpg`：登录后 Dashboard 页面的背景。
+
+
+# 任务二：Figma 网页还原 (Figma Landing Page)
+
+根据 Figma 设计稿完美还原一个响应式的 Landing Page (LP)。
+
+## 🔗 项目演示
+访问地址：
+```
+http://localhost/homework/figma/index.html
+```
+
