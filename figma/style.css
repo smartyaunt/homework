@@ -679,12 +679,11 @@ ul {
     padding: 50px 40px;
     width: 75%;
     position: relative;
-    z-index: 1;
 }
 
 .box-right {
     margin-left: auto;
-    padding-left: 150px;
+    padding-left: 250px;
     padding-right: 40px;
 }
 
@@ -696,18 +695,19 @@ ul {
 
 .reason-number-label {
     position: absolute;
-    top: -30px;
+    top: 0px;
     line-height: 1;
     color: #EFAFA2;
     font-family: "Times New Roman", serif; 
+    z-index: 3;
 }
 
 .label-left {
-    left: 50px; 
+    left: -40px; 
 }
 
 .label-right {
-    right: 50px;
+    right: -40px;
 }
 
 .reason-num {
